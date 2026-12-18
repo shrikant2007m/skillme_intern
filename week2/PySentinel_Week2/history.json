@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-12-18T13:03:51+05:30",
+    "results": [
+      {
+        "name": "Disk Space",
+        "status": "OK",
+        "detail": "74.6% free (354.37 GB available)"
+      },
+      {
+        "name": "Folder Size",
+        "status": "OK",
+        "detail": "C:\\Users\\mshri\\Downloads\\PySentinel_Week2_Complete\\PySentinel_Week2: 0.01 MB"
+      },
+      {
+        "name": "Large File",
+        "status": "OK",
+        "detail": "No files larger than 100.0 MB."
+      }
+    ]
+  }
+]
